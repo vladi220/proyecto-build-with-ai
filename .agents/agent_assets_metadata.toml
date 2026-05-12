@@ -6,3 +6,9 @@ id = "g2_7iR-Qh-Y0mU9_0TwOy"
 uri = "file://README.md"
 type = "text"
 title = "README.md — Guía de Backend Seguro con IA"
+
+[[outputs]]
+id = "66xjJymCx5uAi9Zophora"
+uri = "file://DEPLOY.md"
+type = "text"
+title = "Guía de despliegue — GitHub + Vercel"
