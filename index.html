@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Propuesta de Proyecto de IA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="header-inner">
+        <span class="logo">AI Studio</span>
+        <nav class="nav">
+          <a href="#">Inicio</a>
+          <a href="#">Proyectos</a>
+          <a href="#">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <h1 class="hero-title">Envía tu propuesta</h1>
+        <p class="hero-subtitle">
+          Comparte tu idea de proyecto de inteligencia artificial. Nuestro equipo la revisará y te dará una respuesta en menos de 48 horas.
+        </p>
+      </section>
+
+      <div class="card">
+        <form
+          class="form"
+          action="/api/propuestas"
+          method="POST"
+        >
+          <div class="form-row two-col">
+            <div class="field">
+              <label for="nombre" class="label">Nombre completo</label>
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                class="input"
+                placeholder="Ada Lovelace"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="email" class="label">Correo electrónico</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="input"
+                placeholder="ada@ejemplo.com"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="titulo" class="label">Título del proyecto</label>
+            <input
+              type="text"
+              id="titulo"
+              name="titulo"
+              class="input"
+              placeholder="Ej. Clasificador de imágenes médicas con Gemini"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="categoria" class="label">Categoría</label>
+            <select id="categoria" name="categoria" class="input select" required>
+              <option value="" disabled selected>Selecciona una categoría</option>
+              <option value="vision">Visión por computadora</option>
+              <option value="nlp">Procesamiento de lenguaje natural</option>
+              <option value="generacion">Generación de contenido</option>
+              <option value="automatizacion">Automatización</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="propuesta" class="label">
+              Descripción de la propuesta
+              <span class="label-hint">Mínimo 100 caracteres</span>
+            </label>
+            <textarea
+              id="propuesta"
+              name="propuesta"
+              class="textarea"
+              placeholder="Describe tu idea: qué problema resuelve, qué tecnologías de IA planeas usar, cuál sería el impacto esperado…"
+              rows="7"
+              minlength="100"
+              required
+            ></textarea>
+          </div>
+
+          <div class="field checkbox-field">
+            <input type="checkbox" id="terminos" name="terminos" required />
+            <label for="terminos" class="checkbox-label">
+              Acepto los <a href="#" class="link">términos y condiciones</a> y la
+              <a href="#" class="link">política de privacidad</a>
+            </label>
+          </div>
+
+          <div class="form-footer">
+            <p class="form-note">
+              Tu propuesta se enviará de forma segura. La API Key nunca se expone en el frontend.
+            </p>
+            <button type="submit" class="btn-submit">
+              <span>Enviar propuesta</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 AI Studio — Todos los derechos reservados</p>
+    </footer>
+  </div>
+</body>
+</html>
