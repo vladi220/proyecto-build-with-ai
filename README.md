@@ -294,3 +294,4 @@ pnpm --filter @workspace/db run push
 ---
 
 > **Recuerda:** La seguridad no es una característica adicional, es la base. Mantén tus claves en el servidor, usa variables de entorno, y nunca confíes en que el código del frontend es privado.
+> 
