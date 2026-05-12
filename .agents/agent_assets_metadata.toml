@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "g2_7iR-Qh-Y0mU9_0TwOy"
+uri = "file://README.md"
+type = "text"
+title = "README.md — Guía de Backend Seguro con IA"
